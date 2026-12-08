@@ -1,0 +1,3 @@
+compound,IC50_uM,CI95_uM,hill_slope,R2
+compound_A,60.4,58.8 to 62.3,1.51,0.994
+compound_B,141.3,138.4 to 143.6,1.53,0.991
